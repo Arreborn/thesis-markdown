@@ -1,6 +1,7 @@
 # TQPR10
 
-Change this `README` to fit your own project.
+Change this `README` to fit your own project. Clone it, remove the `.git`
+folder, and push it to your own student GitLab.
 
 This repository is organized with separate folders for documents (e.g., the main
 thesis work) and one folder with the code. For the thesis, the easiest place to
